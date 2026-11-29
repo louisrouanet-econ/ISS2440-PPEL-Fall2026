@@ -6,5 +6,5 @@ No quiz this week: there is no required reading.
 
 ## Important deadlines
 
-- Final exam (Part IV + debate): Dec 5-11, Registrar-assigned time
+- Final exam (Part IV, Weeks 11-14): Dec 5-11, Registrar-assigned time — study guide: ISS2440_Final_Study_Guide.pdf (in this folder)
 - Thanksgiving break Nov 23-27 precedes this week
